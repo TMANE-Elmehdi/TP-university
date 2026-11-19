@@ -1,0 +1,60 @@
+TP technologies WEB (prof DAAIF):
+
+
+####################################### EXERCISE nb 1 #######################################
+
+
+#######################################
+###----"nslookup" : is a tool for asking DNS questions directly. 
+Its main job is to turn a domain name into an IP address 
+and show you which DNS server answered.------###
+
+I)Requête DNS simple
+--1)Quel est le serveur DNS utilisé par défaut sur votre machine ?
+-->192.168.1.1
+
+--2)Quelle est l'adresse IP de google.com ?
+-->142.251.142.142
+
+--3)Remarquez-vous la mention "Non-authoritative answer" ? Que signifie-t-elle ?
+--> i t mean that i did not get the answer directly from the "authoritative name server" 
+---but rather from the cache of the DNS server of my "internet service provider"
+
+
+
+#######################################
+###------nslookup type=A google.com/nslookup type=AAAA google.com------###
+
+II)Requêtes avec types spécifiques
+--1)Quelle est la différence entre les enregistrements A et AAAA ?
+--> the difference between using type=A and type=AAAA is that the first one return only the IPv4 addresses
+--- and the second one returns only the IPv6 addresses
+
+--2)Quels sont les serveurs de messagerie (MX) de Gmail ? Quel est le plus prioritaire ?
+-->i have a portable wifi that can only handle basic A/AAAA lookups so i can't answer this right now 
+
+--3)Combien de serveurs NS possède google.com ?
+--> it has 4 NS servers
+
+
+
+#######################################
+III)Utiliser un serveur DNS spécifique
+--1)Les adresses IP retournées sont-elles identiques ?
+--> mo the IP addresses returned are not the same 
+
+--2)Pourquoi peuvent-elles différer ?
+-->the addresses might change because google is a big company and it has a lot of servers 
+---and it also it depends on the my location and the DNS server's I specified so I can get an answer from the nearest server to me   
+
+--3)Quel serveur DNS correspond à quelle entreprise ?
+--> 8.8.8.8 : google / 1.1.1.1: cloudflare / 208.67.222.22 : OpenDNS
+
+
+
+
+
+####################################### EXERCISE nb 2 #######################################
+
+
+
