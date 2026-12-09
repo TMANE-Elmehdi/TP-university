@@ -24,7 +24,7 @@ public class Livre implements Empruntable{
         this.emp = Boolean.FALSE;
         System.out.println(titre+" "+auteur+" "+emp);
     }
-
+    @Override
     public void afficherData(){
         System.out.println(titre+" "+auteur+" "+emp);
     }

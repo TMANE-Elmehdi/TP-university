@@ -11,9 +11,17 @@ public class GestionBibliothequeApp {
         Utilisateur user1 = new Utilisateur("Houssam");
         Utilisateur user2 = new Utilisateur("Anas");
 
+
+        System.out.println("results after getting livre1 and dvd1");
         user1.emprunterObjet(livre1);
         livre2.afficherData();
         user2.emprunterObjet(dvd1);
+        dvd2.afficherData();
+
+        System.out.println("results after returning livre1 and dvd1");
+        user1.retournerObjet(livre1);
+        livre2.afficherData();
+        user2.retournerObjet(dvd1);
         dvd2.afficherData();
 
     }

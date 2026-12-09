@@ -26,6 +26,7 @@ public class DVD implements Empruntable{
         System.out.println(titre+" "+realisateur+" "+emp);
     }
 
+    @Override
     public void afficherData(){
         System.out.println(titre+" "+realisateur+" "+emp);
     }
